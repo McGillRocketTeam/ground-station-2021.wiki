@@ -1,6 +1,6 @@
 Welcome to the ground-station-2020 wiki!
 
-# Purpose
+### Purpose
 This repository is being used for several projects:
 * New Ground-Station GUI written in Java
 * Antenna tracking software
