@@ -12,7 +12,7 @@
 
 5. In git bash, type: git clone https://github.com/McGillRocketTeam/ground-station-2020.git
 
-6. Checkout either master or dev branch for Simulator using `git checkout master-tracker` or `git checkout dev-tracker` respectively
+6. Checkout either master or dev branch for Simulator using `git checkout master-tracker` or `git checkout dev-tracker` respectively (use dev branch for all development, merge in to master once code is definitely working)
 
 7. Setup a virtual environment for your system, follow instructions [here](https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/26/python-virtual-env/) for command line, or [here](https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html) if you'd prefer to setup the virtual environment in PyCharm.
 
